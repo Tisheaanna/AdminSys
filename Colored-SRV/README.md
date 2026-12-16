@@ -1,13 +1,3 @@
-<!--
-
-1- Création du serveur, sans interface graphique : pourquoi ? Parce que ca me fait chier et je trouve que ç asert à rien, en tout cas pour ce que je vais en faire 
-2- Création du script par claude code 
-3- Télérchement dans la VM
-4- Vérifier les couleurs et changer au besoin 
-
-><!-->
-
-
 <div align="center">
 <img src="img/banner.png">
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&pause=1200&color=F778BA&center=true&vCenter=true&width=600&lines=Setting+up+a+pink+server+%F0%9F%8C%B8;Core+Windows+Server+%E2%9C%A8" alt="Typing SVG" />
@@ -42,23 +32,21 @@
 <img src="img/theme-2-Lavender.png">
 
 #### Ocean  
-<img src="img/theme-3-Ocean.png.png">
+<img src="img/theme-3-Ocean.png">
 
 #### Coral 
 <img src="img/theme-4-Coral.png">
 
-## 🤖 How I worked
+## ⚙️ How it's works
+On your computer or VM write this powershell cmd :
 
-[Keep the line that matches the repository and delete the other one.]
+<pre>
+Invoke-WebRequest "https://raw.githubusercontent.com/Tisheaanna/AdminSys/main/Colored-SRV/script/(name-depend-on-your-choice).ps1" -OutFile (name-depend-on-your-choice).ps1
+powershell -ExecutionPolicy Bypass -File .\(name-depend-on-your-choice).ps1
+start powershell
+</pre>
 
-I wrote all the project by myself, I used an AI assistant as a learning aid, the same way I would use documentation or a tutorial.
-
-Written without any AI assistance, using only the official documentation and my own notes.
-
-## 🌱 Coming later
-
-[Item · Item · Item]
-
+And your done, fast and easy !
 
 <div align="center">
 
