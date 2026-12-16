@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/banner.jpg" width="100%" alt="Pink pixel art sky banner" />
+<img src="img/banner.jpg" width="100%" alt="Pink pixel art sky banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&pause=1200&color=F778BA&center=true&vCenter=true&width=650&lines=AdminSys+%F0%9F%92%BB;Learning+system+administration+%F0%9F%8C%B1;One+folder+per+topic+%E2%9C%A8" alt="AdminSys" />
 
