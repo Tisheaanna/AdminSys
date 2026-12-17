@@ -17,9 +17,13 @@
 ├── 📁 <a href="img/">img/</a>
 ├── 📁 <a href="script/">script/</a>
 │   ├── 🪸 <a href="script/Coral">Coral</a>
+│   ├── 🪸 <a href="script/theme-coral-contrasted.ps1">theme-coral-contrasted.ps1</a>
 │   ├── 💜 <a href="script/Lavender">Lavender</a>
+│   ├── 💜 <a href="script/theme-lavender-contrasted.ps1">theme-lavender-contrasted.ps1</a>
 │   ├── 🌊 <a href="script/Ocean">Ocean</a>
-│   └── 🏺 <a href="script/Terracotta">Terracotta</a>
+│   ├── 🌊 <a href="script/theme-ocean-contrasted.ps1">theme-ocean-contrasted.ps1</a>
+│   ├── 🏺 <a href="script/Terracotta">Terracotta</a>
+│   └── 🏺 <a href="script/theme-terracotta-contrasted.ps1">theme-terracotta-contrasted.ps1</a>
 └── 📄 README.md
 </pre>
 
@@ -28,14 +32,27 @@
 #### Terracotta  
 <img src="img/theme-1-Terracotta_1.png">
 
+#### Terracotta  Contarsted 
+<img src="img/terracotta_1.png">
+
 #### Lavender  
 <img src="img/theme-2-Lavender.png">
+
+#### Lavender  Contrasted
+<img src="img/lavender_1.png">
 
 #### Ocean  
 <img src="img/theme-3-Ocean.png">
 
+#### Ocean Contrasted
+<img src="img/ocean_1.png">
+
+
 #### Coral 
 <img src="img/theme-4-Coral.png">
+
+#### Coral Contrasted
+<img src="img/coral_1.png">
 
 ## ⚙️ How it's works
 On your computer or VM write this powershell cmd :
