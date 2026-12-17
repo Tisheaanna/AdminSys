@@ -19,7 +19,7 @@ Each topic lives in its own folder, with its own README explaining what I did, h
 
 | | Topic | What it covers | Status |
 |---|---|---|---|
-| 🖥️ | [Pink Server](Pink-Server/) | Setting up a server with pink powershell | 🚧 In progress |
+| 🖥️ | [Colored server](Colored-SRV/) | Setting up a server with a colorfull powershell | ✅ |
 | 🖥️ | [Server setup](server-setup/) | Setting up a server from scratch | 🚧 In progress |
 
 ## 📜 How each folder works
